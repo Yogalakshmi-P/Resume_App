@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resume Matcher</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+  </head>
+  <body>
+    <h1>Resume Matcher</h1>
+
+    <form id="matcherForm">
+      <label>Job Description PDF:</label>
+      <input
+        type="file"
+        id="jobDescription"
+        accept="application/pdf"
+        required
+      />
+
+      <label>Resume PDF:</label>
+      <input type="file" id="resume" accept="application/pdf" required />
+
+      <button type="submit">Check Match</button>
+    </form>
+
+    <div id="result"></div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+  </body>
+</html>
